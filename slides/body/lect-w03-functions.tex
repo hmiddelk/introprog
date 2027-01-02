@@ -402,7 +402,7 @@ Lokala, nästlade funktionsdeklarationer är tyvärr inte tillåtna i många and
 \item Vi kan till exempel tilldela en variabel ett \Emph{funktionsvärde}.
 \pause
 \item Med hjälp \Alert{enbart} \Emph{funktionsnamnet} får vi funktionen som har ett \Alert{värde} (inga argument har applicerats än):
-\begin{REPLnonum}
+\begin{REPLnonum}[basicstyle=\fontsize{10}{12}\selectfont\SlideFontSize{7.5}{9.5}\ttfamily\color{white}]
 scala> def add(a: Int, b: Int) = a + b
 
 scala> val f = add  
@@ -823,7 +823,7 @@ Den nyfikne kan läsa förslaget före omröstning här: \\ \url{https://docs.sc
 
 \begin{Slide}{Stegade funktioner, ''Curry-funktioner''}
 Om en funktion har multipla parameterlistor kan man skapa \Emph{stegade funktioner} \Eng{curried functions}, även kallat \Emph{partiellt applicerade} funktioner \Eng{partially applied functions} eller \Emph{''Curry''-funktioner}.
-\begin{REPLnonum}
+\begin{REPLnonum}[basicstyle=\fontsize{10}{12}\selectfont\SlideFontSize{8}{10}\ttfamily\color{white}]
 scala> def add(x: Int)(y: Int) = x + y
 
 scala> val öka = add(1)
@@ -847,7 +847,7 @@ def f(x: Int): Int => Int =
 \end{Code}
 Funktionen \code{g} \Alert{fångar} den lokala variabeln \code{a} i ett funktionsobjekt.
 \pause
-\begin{REPLnonum}
+\begin{REPLnonum}[basicstyle=\fontsize{10}{12}\selectfont\SlideFontSize{8}{10}\ttfamily\color{white}]
 scala> val funkis = f(1)
 val funkis: Int => Int = Lambda7356/0x0000000841ed2840@1bda26bc
 

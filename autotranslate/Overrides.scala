@@ -3324,6 +3324,59 @@ Digging tunnels and catching block worms give points.""",
     // lect-w03-functions:52, slide-only title, printed "If this week's topic"
     """Om veckans tema: Funktioner"""
       -> ("""About this week's topic: Functions"""),
+    // lect-w03-functions:156, printed "if it is unique which parameter is meant" (entydigt = unambiguous)
+    """Kompilatorn fyller alltså i argumentet åt oss, om det är \Alert{entydigt} vilken parameter som avses."""
+      -> """So the compiler fills in the argument for us, if there is \Alert{no ambiguity} about which parameter is meant.""",
+    // lect-w03-functions:198, one line, so that the slide fits on the page
+    """En parameterlös funktion deklarerad \Alert{utan} \code{()} ska anropas \Alert{utan} \code{()}."""
+      -> """A function declared \Alert{without} \code{()} must be called \Alert{without} \code{()}.""",
+    // lect-w03-functions:207, two lines instead of three, the last line was below the slide
+    """Deklaration utan \code{()} möjliggör \Emph{enhetlig access}: implementationen kan ändras från \code{val} till \code{def} eller tvärtom, \Emph{utan} att \Alert{användandet} påverkas."""
+      -> """Declaring without \code{()} allows \Emph{uniform access}: a \code{val} can be changed to a \code{def}, or vice versa, \Emph{without} affecting \Alert{how it is used}.""",
+    // lect-w03-functions:512, slide title, took two lines
+    """Slumptalsfrö: få samma slumptal varje gång"""
+      -> """Random seed: same random numbers every time""",
+    // lect-w03-functions:522 comment, ran out of the box
+    """skapa ny slumpgenerator med frö 42"""
+      -> """new random generator with seed 42""",
+    // lect-w03-functions:770, printed "It looks pretty neat": klyddigt = messy, so it said the opposite
+    """Det ser rätt klyddigt ut med \code+({+  och \code+})+ eller vad tycker du?"""
+      -> """It looks rather messy with \code+({+ and \code+})+, don't you think?""",
+    // lect-w03-functions:771, shorter, so that f(expression) fits on the same line
+    """det är helt ok att byta ut vanliga parenteser:"""
+      -> """you can replace ordinary parentheses:""",
+    // lect-w03-functions:773, printed "One can therefore omit ... better readability :"
+    """Man kan alltså skippa yttre parentesparet för \Alert{bättre läsbarhet}:"""
+      -> """So you can skip the outer parentheses for \Alert{better readability}:""",
+    // w03-functions-exercise-goals:10, one line, the goals slide was full to the edge
+    """Kunna skapa och använda anonyma funktioner (ä.k. lambda-funktioner)."""
+      -> """Be able to create and use anonymous functions (lambda functions).""",
+    // w03-functions-exercise-goals:19, printed "Familiarize yourself with the difference"
+    """Känna till skillnaden mellan värdeanrop och namnanrop."""
+      -> """Know the difference between call by value and call by name.""",
+    // lect-w03-functions:1015, printed "Read lab instructions:" run together with the link, which broke after "https:" (too wide
+    // at normal size); the link itself goes to the English PDF via Main.redirectExampleLinks
+    """Läs labbinstruktioner:"""
+      -> """Read the lab instructions:\\\footnotesize""",
+    // lect-w03-functions:1033-1035, multi-line string: the cache dropped the | margins on two lines, so stripMargin had nothing to strip
+    """|en sträng som spänner över
+   |flera rader där marginalen fram till vertikalstreck
+   |är bortplockad med stripMargin (kan kombineras med s-interpolatorn)"""
+      -> """|a string that spans several lines,
+   |where the margin up to and including the vertical bar
+   |is removed by stripMargin (can be combined with the s-interpolator)""",
+    // lect-w03-functions:1024 comment, printed "generates crash (except NumberFormatException)": undantaget = the exception
+    """ger krasch (undantaget NumberFormatException)"""
+      -> """crashes (with a NumberFormatException)""",
+    // lect-w03-functions:1044, printed "Check out quick reference what else you can do with strings!"
+    """Kolla \Emph{snabbreferensen} vad mer du kan göra med strängar!"""
+      -> """Check the \Emph{quick reference} to see what else you can do with strings!""",
+    // lect-w03-functions:1067, printed "Fix any all compile errors and all runtime errors before before you proceed."
+    """Fixa \Alert{alla} kompileringsfel och \Alert{alla} körtidsfel \Emph{innan} du går vidare."""
+      -> """Fix \Alert{all} compile errors and \Alert{all} runtime errors \Emph{before} you proceed.""",
+    // lect-w03-functions:1069, printed "A measure that improves readability without changing how the code functions"
+    """En åtgärd som förbättrar läsbarheten utan att ändra hur koden fungerar ur användarens synvinkel kallas \Emph{refaktorisering} ."""
+      -> """Changing code to make it easier to read, without changing how it works from the user's point of view, is called \Emph{refactoring}.""",
     // w03-functions-exercise-goals:6, printed "true and false functions"
     """Kunna förklara skillnaden mellan äkta och ''oäkta'' funktioner."""
       -> ("""Be able to explain the difference between pure and ''impure'' functions."""),
