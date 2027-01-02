@@ -157,12 +157,22 @@
 \newcommand\WHAT[1]{\def\what{\emph{#1}}}
 
 
+% Inline code cannot be broken: move it to the next line instead of letting it run into the margin.
+\setlength{\emergencystretch}{3em}
+
 \newcounter{TaskCounter}[section]
+
+\makeatletter
+% No page break between a heading and its first task.
+\newcommand{\TaskPageBreak}{\if@nobreak\else\pagebreak[2]\fi}
+% LaTeX's own \input adds an empty last row, with a too long vertical line, to the quiz tables.
+\newcommand{\TableInput}[1]{\@@input #1 }
+\makeatother
 
 \newcommand{\Task}{%
 \refstepcounter{TaskCounter}%
 \ifnum\value{TaskCounter}>1\vspace{1em}\else\vspace{0.25em}\fi%
-\pagebreak[2]
+\TaskPageBreak
 \noindent{\Emph{\ifswedish Uppgift \else Task \fi~\arabic{TaskCounter}.}~}%
 }
 
@@ -202,7 +212,7 @@
 \newcommand{\DescrCount}{\refstepcounter{DescrCounter}\Alph{DescrCounter}}
 
 \newenvironment{ConceptConnections}[1][0.5cm]%
-{\begingroup\renewcommand{\arraystretch}{1.2}\vspace{1em}\raggedright\begin{tabular}{@{}l |c p{#1} c| p{0.55\textwidth}}}%
+{\begingroup\let\input\TableInput\renewcommand{\arraystretch}{1.2}\vspace{1em}\raggedright\begin{tabular}{@{}l |c p{#1} c| p{0.55\textwidth}}}%
 {\end{tabular}\vspace{1em}\endgroup}
 
 \newcommand{\Connect}[2]      {#1  &  \ConceptCount  &   &   \DescrCount  &  #2 \\}
