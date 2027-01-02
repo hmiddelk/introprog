@@ -3413,6 +3413,9 @@ Digging tunnels and catching block worms give points.""",
     // w03-functions-exercise:407, Task 9 solution, printed "eventually the error might occur"
     """eventuellt kan felet inträffa i standardbibliotekets funktioner och då är din egen funktion tidigare i anropskedjan"""
       -> ("""the error may occur in a function of the standard library, in which case your own function is earlier in the call chain"""),
+    // w03-functions-exercise:72, Task 2, the expression ran off the page; on its own line, and with a question mark
+    """Vad är värdet av uttrycket \code{öka(minska(öka(öka(minska(minska())))))}"""
+      -> """What is the value of this expression?\\\code{increase(decrease(increase(increase(decrease(decrease())))))}""",
     // w03-functions-exercise:97, Task 2 solution, printed "Further, more exact explanation: An parameter"; brace-unbalanced like the key
     """Längre, mer exakt förklaring:} En \textbf{parameter} är en deklaration av en oföränderlig variabel i ett funktionshuvud vars namn finns tillgängligt lokalt i funktionskroppen."""
       -> ("""Longer, more exact explanation:} A \textbf{parameter} is a declaration of an immutable variable in a function header, whose name is available locally in the function body."""),
